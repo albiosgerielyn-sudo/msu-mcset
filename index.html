@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSU-MCEST | Academic Departments</title>
+    
+    <!-- CSS External -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Logo and Navigation (smaller logo) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="logo-msu.png" alt="MSU Logo" class="logo">
+                <div class="logo-text">
+                    <h1>MSU-MCEST</h1>
+                    <p>Mindanao State University - Maigo</p>
+                </div>
+            </div>
+            <nav class="navbar">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#departments">Academics</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section - Large Logo with Background Image -->
+    <section class="hero-section" id="home">
+        <div class="hero-background" style="background-image: url('bkg.png');">
+            <div class="hero-overlay">
+                <div class="container">
+                    <div class="hero-content">
+                        <!-- Large Logo as main focus -->
+                        <div class="hero-logo-container">
+                            <img src="logo-msu.png" alt="MSU-MCEST Logo" class="hero-logo">
+                        </div>
+                        <h1 class="hero-title">MSU-MCEST</h1>
+                        <p class="hero-subtitle">Mindanao State University - Maigo College of Science, Education and Technology</p>
+                        <div class="hero-buttons">
+                            <a href="#about" class="hero-btn primary">Explore <i class="fas fa-arrow-down"></i></a>
+                            <a href="#departments" class="hero-btn secondary">Our Departments <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About <span>MSU-MCEST</span></h2>
+                <p>Your First Choice for Quality Education</p>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Left Column - Image -->
+                <div class="about-image-col">
+                    <img src="about-campus.jpg" alt="MSU-MCEST Campus Building" class="about-main-image">
+                    <div class="image-caption">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Main Campus - Maigo, Lanao del Norte</span>
+                    </div>
+                </div>
+                
+                <!-- Right Column - Text Content -->
+                <div class="about-text-col">
+                    <h3>Mindanao State University - Maigo College of Science, Education and Technology</h3>
+                    
+                    <div class="about-highlight">
+                        <i class="fas fa-quote-left"></i>
+                        <p>With its education programs consistently achieving a 100% passing rate in the Licensure Examination for Teachers (LET) and even producing board topnotchers, <strong>MSU-MCEST</strong> continues to aim for excellence in instruction, research, and community service.</p>
+                    </div>
+                    
+                    <p>The campus envisions further expansion into the fields of science, technology, and innovation, responding proactively to the educational and developmental needs of its surrounding communities. As a COPC-certified institution, it has been recognized for its commitment to quality education and operational excellence.</p>
+                    
+                    <div class="about-stats">
+                        <div class="about-stat-item">
+                            <div class="stat-number">20+</div>
+                            <div class="stat-label">Academic Programs</div>
+                        </div>
+                        <div class="about-stat-item">
+                            <div class="stat-number">81</div>
+                            <div class="stat-label">Skilled Faculty</div>
+                        </div>
+                        <div class="about-stat-item">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">LET Passing Rate</div>
+                        </div>
+                    </div>
+                    
+                    <a href="http://msumcest.edu.ph" target="_blank" class="about-link-btn">
+                        Visit Official Website <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Departments Section - UPDATED with centered buttons and no program badges -->
+    <section class="departments-section" id="departments">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span>Academic Departments</span></h2>
+                <p>Explore our diverse academic programs designed to equip students with cutting-edge knowledge and practical skills</p>
+            </div>
+
+            <div class="dept-grid">
+                <!-- DHESS -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dhess.php">
+                    <div class="card-image">
+                        <img src="dhess-logo.png" alt="DHESS Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DHESS</h3>
+                        <p class="dept-fullname">Humanities, Education & Social Sciences</p>
+                        <p class="dept-description">Teacher Education · Social Studies · Values Education</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dhess.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DCS -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dcs.php">
+                    <div class="card-image">
+                        <img src="dcs-logo.png" alt="DCS Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DCS</h3>
+                        <p class="dept-fullname">Computer Science</p>
+                        <p class="dept-description">Programming · AI · Data Science · Networks</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dcs.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DHM -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dhm.php">
+                    <div class="card-image">
+                        <img src="dhm-logo.png" alt="DHM Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DHM</h3>
+                        <p class="dept-fullname">Hospitality Management</p>
+                        <p class="dept-description">Hotel Management · Tourism · Culinary Arts</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dhm.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DIT -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dit.php">
+                    <div class="card-image">
+                        <img src="dit-logo.png" alt="DIT Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DIT</h3>
+                        <p class="dept-fullname">Industrial Technology</p>
+                        <p class="dept-description">Automotive · Electronics · Drafting · Food Tech</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dit.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DET -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_det.php">
+                    <div class="card-image">
+                        <img src="det-logo.png" alt="DET Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DET</h3>
+                        <p class="dept-fullname">Engineering Technology</p>
+                        <p class="dept-description">Mechanical · Electrical · Civil · Computer</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_det.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DNSM -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dnsm.php">
+                    <div class="card-image">
+                        <img src="dnsm-logo.png" alt="DNSM Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DNSM</h3>
+                        <p class="dept-fullname">Natural Science & Mathematics</p>
+                        <p class="dept-description">Biology · Chemistry · Physics · Mathematics</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dnsm.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DCJE -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dcje.php">
+                    <div class="card-image">
+                        <img src="dcje-logo.png" alt="DCJE Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-gavel"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DCJE</h3>
+                        <p class="dept-fullname">Criminal Justice Education</p>
+                        <p class="dept-description">Criminology · Law Enforcement · Forensic Science</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dcje.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DSW -->
+                <div class="dept-card" data-url="http://msumcest.edu.ph/pages/academics/acad_dept_dsw.php">
+                    <div class="card-image">
+                        <img src="dsw-logo.png" alt="DSW Logo" class="dept-logo" onerror="this.style.display='none'; this.parentElement.parentElement.classList.add('fallback');">
+                        <div class="card-icon-fallback">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>DSW</h3>
+                        <p class="dept-fullname">Social Work</p>
+                        <p class="dept-description">Community Development · Social Welfare</p>
+                        <div class="card-footer" style="justify-content: center;">
+                            <a href="http://msumcest.edu.ph/pages/academics/acad_dept_dsw.php" target="_blank" class="card-link">Visit Page <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact <span>Us</span></h2>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>P-4, Labu-ay, Maigo, Lanao del Norte</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+63 935 806 6913</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>secretary.msat@msu.edu.ph</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.511632514681!2d123.9583!3d8.1617!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMDknNDIuMSJOIDEyM8KwNTcnMzAuMCJF!5e0!3m2!1sen!2sph!4v1620000000000!5m2!1sen!2sph" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo-msu.png" alt="MSU-MCEST" class="footer-logo">
+                    <h4>MSU-MCEST</h4>
+                    <p>Mindanao State University - Maigo College of Science, Education and Technology</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#departments">Academics</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Departments</h4>
+                    <ul>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dhess.php" target="_blank">DHESS</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dcs.php" target="_blank">DCS</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dhm.php" target="_blank">DHM</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dit.php" target="_blank">DIT</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_det.php" target="_blank">DET</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dnsm.php" target="_blank">DNSM</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dcje.php" target="_blank">DCJE</a></li>
+                        <li><a href="http://msumcest.edu.ph/pages/academics/acad_dept_dsw.php" target="_blank">DSW</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 MSU-MCEST. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript External -->
+    <script src="script.js"></script>
+</body>
+</html>
